@@ -1,0 +1,41 @@
+# Data files (hosted on Hugging Face)
+*.jsonl
+*.csv
+*.xlsx
+*.numbers
+
+# Model weights (hosted on Hugging Face)
+toefl_judge_adapter/
+*.safetensors
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+.venv/
+.env
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Logs
+*.log
+
+# Local evaluation outputs
+toefl_evaluations.csv
+toefl_predictions.csv
